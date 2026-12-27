@@ -17,7 +17,8 @@
     "service_worker": "js/background.js",
     "type": "module"
   },
-  "description": "仅在川大教学站点击时导入当前题目的样例至本机 CPH-NG。",
+  "description": "基于 Competitive Companion 和 CPH-NG 的非官方川大适配。点击时导入当前题目样例至本机。",
+  "homepage_url": "https://github.com/lavazzh/scu-cph-companion",
   "host_permissions": [
     "http://localhost/"
   ],

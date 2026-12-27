@@ -1,12 +1,14 @@
 # SCU CPH Companion
 
+> **非官方川大适配版** · 本项目由 lavazzh 基于 [Competitive Companion](https://github.com/jmerle/competitive-companion)（© 2017 Jasper van Merle）和 [CPH-NG](https://github.com/langningchen/cph-ng)（© 2026 Langning Chen）的成果开发。原项目版权归原作者所有。感谢两位作者及社区贡献者。[版权声明、修改范围与许可证](SCU-Template/NOTICE.md)
+
 从川大教学站把当前题目的样例导入本机 CPH-NG。红色加号负责抓题，VS Code 扩展负责文件名和代码模板。仅供课程允许的练习使用，项目与学校无隶属关系。
 
 **[下载完整安装包](https://github.com/lavazzh/scu-cph-companion/releases/latest/download/scu-cph-companion.zip)** · [所有版本与校验值](https://github.com/lavazzh/scu-cph-companion/releases)
 
 ## 安装
 
-完整包内有 SCU-C 文件夹、scu-c-template.vsix 和本说明。普通用户无需安装 Node.js。建议先解压到长期保留的目录，移动扩展文件夹后需重新加载。
+完整包内有 SCU-C 文件夹、scu-c-template.vsix、版权声明、许可证和本说明。普通用户无需安装 Node.js。建议先解压到长期保留的目录，移动扩展文件夹后需重新加载。
 
 1. 安装桌面版 VS Code、[CPH-NG](https://marketplace.visualstudio.com/items?itemName=langningchen.cph-ng) 和本机编译器。C 使用 gcc，洛谷 C++ 模板需要支持 bits/stdc++.h 的 g++。先在 VS Code 打开自己的本地作业文件夹。
 2. 在 VS Code 扩展面板的“…”菜单里选择“从 VSIX 安装”，打开 scu-c-template.vsix。若提示重载窗口，按提示操作。

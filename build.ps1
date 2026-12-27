@@ -17,6 +17,8 @@ $files += $manifest.icons.PSObject.Properties.Value | ForEach-Object { "SCU-C/$_
 $stream = [IO.File]::Create($zip)
 $archive = [IO.Compression.ZipArchive]::new($stream,'Create')
 try {
+  $files += 'SCU-Template/NOTICE.md'
+  $files += Get-ChildItem SCU-Template/licenses -File -Filter '*.txt' | ForEach-Object { "SCU-Template/licenses/$($_.Name)" }
   foreach ($file in $files) {
     [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive,(Join-Path $PSScriptRoot $file),$file) | Out-Null
   }

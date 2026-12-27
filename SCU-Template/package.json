@@ -3,7 +3,7 @@
   "displayName": "抓题模板 · 川大 C 与洛谷 C++",
   "version": "1.2.0",
   "repository": "https://github.com/lavazzh/scu-cph-companion.git",
-  "files": ["extension.js", "setup.js", "path-script.js", "README.md"],
+  "files": ["extension.js", "setup.js", "path-script.js", "README.md", "NOTICE.md", "licenses/**"],
   "contributes": {
     "commands": [
       {"command":"scuCompanion.setup","title":"SCU: 启用抓题保存规则"},
@@ -16,5 +16,5 @@
   "activationEvents": ["onStartupFinished"],
   "main": "./extension.js",
   "capabilities": { "untrustedWorkspaces": { "supported": false } },
-  "license": "UNLICENSED"
+  "license": "SEE LICENSE IN NOTICE.md"
 }

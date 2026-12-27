@@ -1,3 +1,25 @@
+// Adapted from CPH-NG 0.7.13, res/defaultScript.js
+// https://github.com/langningchen/cph-ng
+// Modified by lavazzh on 2026-12-27: SCU .c naming, folder selection,
+// collision handling and platform-specific .cpp naming.
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Langning Chen
+//
+// This file is part of cph-ng.
+//
+// cph-ng is free software: you can redistribute it and/or modify
+// it under the terms of the GNU General Public License as published by
+// the Free Software Foundation, either version 3 of the License, or
+// (at your option) any later version.
+//
+// cph-ng is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+// GNU General Public License for more details.
+//
+// You should have received a copy of the GNU General Public License
+// along with cph-ng.  If not, see <https://www.gnu.org/licenses/>.
+
 // CPH-NG 自定义保存路径脚本
 // 川大使用题号.c，其他站点保留原 .cpp 命名。
 // MODE = 'ask'   → 每次抓题弹文件夹选择器，选哪个目录就生成到哪
