@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.vsix
+.cph-ng/
+.vscode/
+*.bak
+/path-script.js
+/导入测试/

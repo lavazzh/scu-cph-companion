@@ -1,0 +1,20 @@
+{
+  "name": "scu-c-template",
+  "displayName": "抓题模板 · 川大 C 与洛谷 C++",
+  "version": "1.2.0",
+  "repository": "https://github.com/lavazzh/scu-cph-companion.git",
+  "files": ["extension.js", "setup.js", "path-script.js", "README.md"],
+  "contributes": {
+    "commands": [
+      {"command":"scuCompanion.setup","title":"SCU: 启用抓题保存规则"},
+      {"command":"scuCompanion.restore","title":"SCU: 恢复原保存规则"}
+    ]
+  },
+  "publisher": "scu-local",
+  "description": "为 CPH-NG 新导入的川大 C 和洛谷 C++ 空白题目插入模板并定位光标。",
+  "engines": { "vscode": "^1.85.0" },
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "capabilities": { "untrustedWorkspaces": { "supported": false } },
+  "license": "UNLICENSED"
+}
